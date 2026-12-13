@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso de GitHub</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="imagens/faviconcourse.jpeg" type="image/x-icon">
+</head>
+<body>
+    <!-- Botão de Toggle para a Sidebar -->
+    <button class="toggle-btn" id="toggle-sidebar">☰ Menu</button>
+    <!-- Botão para alternar entre modos claro e escuro -->
+    <button class="dark-mode-toggle" id="dark-mode-toggle">🌙</button>
+    
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <h3>
+            Conteúdo da Página
+            <button class="hide-sidebar-btn" id="hide-sidebar">&lt;</button>
+        </h3>
+        <a href="#o-que-e-git-github">1. O que é Git e GitHub?</a>
+        <a href="#instalando-git">2. Instalando o Git</a>
+        <a href="#configurando-sua-conta-no-github">3. Configurando sua conta no GitHub</a>
+        <a href="#criando-um-repositorio">4. Criando um Repositório</a>
+        <a href="#comandos-basicos-do-git">5. Comandos Básicos do Git</a>
+        <a href="#enviando-codigo-para-o-github">6. Enviando Código para o GitHub</a>
+        <a href="#colaboracao-no-github">7. Colaboração no GitHub</a>
+        <a href="#github-desktop">8. GitHub Desktop</a>
+        <h3>Páginas Relacionadas</h3>
+        <a href="extras.html">Extras</a>
+        <a href="extras2.html">Extras2</a>
+    </div>
+
+    <!-- Conteúdo Principal -->
+    <div class="container" id="main-content">
+        <h1>Curso de GitHub</h1>
+
+        <!-- Espaço para a imagem -->
+        <div class="image-container">
+            <img src="https://alyssonmach.github.io/Minicurso-Git-e-GitHub/img/5.png" alt="Imagem do Curso">
+        </div>
+
+        <!-- O que é Git e GitHub? -->
+        <section>
+            <h2 id="o-que-e-git-github">1. O que é Git e GitHub?</h2>
+            <p>O Git é um sistema de controle de versão distribuído, criado por Linus Torvalds. Ele permite que desenvolvedores acompanhem e gerenciem alterações no código ao longo do tempo. Já o GitHub é uma plataforma que hospeda repositórios Git e oferece uma série de ferramentas para colaboração e gerenciamento de projetos.</p>
+                
+            <!-- Espaço para a imagem -->
+            <div class="image-container">
+                <img src="" alt="Diferença entre Git e GitHub">
+            </div>
+        </section>
+
+        <!-- Instalando o Git -->
+        <section>
+            <h2 id="instalando-git">2. Instalando o Git</h2>
+            <p>Para começar a usar o Git, você precisa instalá-lo em seu computador. Siga os passos abaixo para instalar o Git:</p>
+            <ul>
+                <li><a href="https://git-scm.com/downloads" target="_blank">Baixe o instalador do Git</a> para o seu sistema operacional.</li>
+                <li>Execute o instalador e siga as instruções na tela.</li>
+                <li>Depois de instalado, abra o terminal ou prompt de comando e execute <code>git --version</code> para verificar se a instalação foi bem-sucedida.</li>
+            </ul>
+
+            <!-- Espaço para a imagem -->
+            <div class="image-container">
+                <img src="imagens/git-installation.jpg" alt="Instalação do Git">
+            </div>
+        </section>
+
+        <!-- Configurando sua conta no GitHub -->
+        <section>
+            <h2 id="configurando-sua-conta-no-github">3. Configurando sua conta no GitHub</h2>
+            <p>Para usar o GitHub, você precisa criar uma conta. Siga os passos abaixo para configurar sua conta no GitHub:</p>
+            <ul>
+                <li><a href="https://github.com/join" target="_blank">Acesse a página de inscrição do GitHub</a>.</li>
+                <li>Preencha o formulário de inscrição com seu nome, endereço de e-mail e senha.</li>
+                <li>Verifique seu endereço de e-mail e complete o processo de configuração da conta.</li>
+            </ul>
+
+            <!-- Espaço para a imagem -->
+            <div class="image-container">
+                <img src="imagens/github-signup.jpg" alt="Inscrição no GitHub">
+            </div>
+        </section>
+
+        <!-- Criando um Repositório -->
+        <section>
+            <h2 id="criando-um-repositorio">4. Criando um Repositório</h2>
+            <p>Para começar a usar o Git e o GitHub, você precisa criar um repositório. Siga os passos abaixo para criar um repositório no GitHub:</p>
+            <ul>
+                <li>Acesse sua conta no GitHub.</li>
+                <li>No canto superior direito, clique no ícone de <strong>+</strong> e selecione <strong>New repository</strong>.</li>
+                <li>Dê um nome ao seu repositório, adicione uma descrição opcional e escolha se o repositório será público ou privado.</li>
+                <li>Selecione <strong>Create repository</strong>.</li>
+            </ul>
+
+            <!-- Espaço para a imagem -->
+            <div class="image-container">
+                <img src="imagens/create-repository.jpg" alt="Criando um repositório no GitHub">
+            </div>
+        </section>
+
+        <!-- Comandos Básicos do Git -->
+        <section>
+            <h2 id="comandos-basicos-do-git">5. Comandos Básicos do Git</h2>
+            <p>Agora que você tem um repositório, vamos aprender alguns comandos básicos do Git:</p>
+            <ul>
+                <li><code>git init</code>: Inicializa um novo repositório Git.</li>
+                <li><code>git add .</code>: Adiciona todos os arquivos modificados à área de preparação.</li>
+                <li><code>git commit -m "mensagem"</code>: Cria um commit com uma mensagem descritiva.</li>
+                <li><code>git push origin main</code>: Envia as alterações para o repositório remoto.</li>
+            </ul>
+
+            <!-- Espaço para a imagem -->
+            <div class="image-container">
+                <img src="imagens/git-commands.jpg" alt="Comandos Básicos do Git">
+            </div>
+        </section>
+
+        <!-- Enviando Código para o GitHub -->
+        <section>
+            <h2 id="enviando-codigo-para-o-github">6. Enviando Código para o GitHub</h2>
+            <p>Depois de fazer alterações no seu código, você pode enviá-las para o GitHub. Siga os passos abaixo para enviar seu código:</p>
+            <ul>
+                <li>Abra o terminal ou prompt de comando na pasta do seu repositório.</li>
+                <li>Adicione os arquivos modificados à área de preparação com <code>git add .</code>.</li>
+                <li>Crie um commit com uma mensagem descritiva usando <code>git commit -m "mensagem"</code>.</li>
+                <li>Envie as alterações para o GitHub com <code>git push origin main</code>.</li>
+            </ul>
+
+            <!-- Espaço para a imagem -->
+            <div class="image-container">
+                <img src="imagens/git-push.jpg" alt="Enviando código para o GitHub">
+            </div>
+        </section>
+
+        <!-- Colaboração no GitHub -->
+        <section>
+            <h2 id="colaboracao-no-github">7. Colaboração no GitHub</h2>
+            <p>O GitHub facilita a colaboração em projetos de software. Aqui estão algumas práticas recomendadas:</p>
+            <ul>
+                <li>Use pull requests para revisar e discutir alterações antes de integrá-las ao projeto principal.</li>
+                <li>Crie issues para rastrear bugs e solicitar novos recursos.</li>
+                <li>Use branches para desenvolver novos recursos e corrigir bugs sem afetar o código principal.</li>
+            </ul>
+
+            <!-- Espaço para a imagem -->
+            <div class="image-container">
+                <img src="imagens/github-collaboration.jpg" alt="Colaboração no GitHub">
+            </div>
+        </section>
+
+        <!-- GitHub Desktop -->
+        <section>
+            <h2 id="github-desktop">8. GitHub Desktop</h2>
+            <p>O GitHub Desktop é uma interface gráfica que simplifica o uso do Git e do GitHub, permitindo gerenciar repositórios, branches e commits de maneira intuitiva. Aqui estão alguns passos para começar com o GitHub Desktop:</p>
+            <ul>
+                <li><strong>Instalação do GitHub Desktop:</strong>
+                    <ul>
+                        <li>Visite o <a href="https://desktop.github.com/">site oficial do GitHub Desktop</a> e baixe o instalador para o seu sistema operacional.</li>
+                        <li>Execute o instalador baixado e siga as instruções na tela para completar a instalação.</li>
+                    </ul>
+                </li>
+                <li><strong>Configuração Inicial:</strong>
+                    <ul>
+                        <li>Após a instalação, abra o GitHub Desktop.</li>
+                        <li>Faça login na sua conta do GitHub ou crie uma nova conta diretamente pelo aplicativo.</li>
+                    </ul>
+                </li>
+                <li><strong>Clonando um Repositório:</strong>
+                    <ul>
+                        <li>No GitHub Desktop, clique em "File" (Arquivo) e selecione "Clone repository" (Clonar repositório).</li>
+                        <li>Escolha o repositório que você deseja clonar da lista de repositórios disponíveis na sua conta do GitHub.</li>
+                        <li>Escolha o local onde deseja salvar o repositório clonado no seu computador.</li>
+                    </ul>
+                </li>
+                <li><strong>Realizando Commits:</strong>
+                    <ul>
+                        <li>Após fazer alterações nos arquivos do seu projeto, o GitHub Desktop mostrará essas alterações.</li>
+                        <li>Adicione uma descrição para o commit na caixa de texto abaixo da lista de arquivos alterados.</li>
+                        <li>Clique em "Commit to main" (Commit para a branch principal) para salvar as alterações localmente.</li>
+                    </ul>
+                </li>
+                <li><strong>Sincronizando com o GitHub:</strong>
+                    <ul>
+                        <li>Para enviar suas alterações para o GitHub, clique em "Push origin" (Enviar para o GitHub).</li>
+                        <li>Isso sincroniza as alterações locais com o repositório remoto no GitHub.</li>
+                    </ul>
+                </li>
+                <li><strong>Gerenciando Branches:</strong>
+                    <ul>
+                        <li>Clique no menu "Current branch" (Branch atual) para criar novas branches, alternar entre branches existentes ou excluir branches que não são mais necessárias.</li>
+                    </ul>
+                </li>
+                <li><strong>Recebendo Atualizações:</strong>
+                    <ul>
+                        <li>Para obter as últimas alterações de um repositório remoto, clique em "Fetch origin" (Buscar do GitHub) para atualizar sua cópia local do repositório.</li>
+                    </ul>
+                </li>
+                <li><strong>Visualização de Histórico:</strong>
+                    <ul>
+                        <li>Utilize a guia "History" (Histórico) para visualizar todos os commits feitos no repositório, incluindo mensagens de commit e alterações associadas.</li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Link de Retorno -->
+        <a href="index.html">← Voltar para a página principal</a>
+    </div>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>&copy; 2024. Wellyngton Molinari. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
