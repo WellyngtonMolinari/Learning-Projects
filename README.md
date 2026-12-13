@@ -1,2 +1,28 @@
-# Learning-Projects
-Consolidated learning projects projects.
+# Estudos e Aprendizado
+
+Cursos, exercícios, quizzes e projetos desenvolvidos durante estudos e experimentações.
+
+Este repositório reúne **11 projetos**, preservados em pastas individuais dentro de `projects/`.
+
+## Projetos
+
+- [CursoDeGithub](./projects/CursoDeGithub/)
+- [CursoIngles](./projects/CursoIngles/)
+- [CursoMatematica](./projects/CursoMatematica/)
+- [AngelScriptCourse](./projects/AngelScriptCourse/)
+- [TopicosInformatica](./projects/TopicosInformatica/)
+- [Quiz-Master](./projects/Quiz-Master/)
+- [QuizBiblico](./projects/QuizBiblico/)
+- [Biblical-Quizz-Game](./projects/Biblical-Quizz-Game/)
+- [InglesAgora](./projects/InglesAgora/)
+- [TemplateCurso](./projects/TemplateCurso/)
+- [Brasil](./projects/Brasil/)
+
+## Organização
+
+- Cada projeto permanece em sua própria pasta.
+- Os repositórios de origem foram mantidos como referência e arquivados após a migração e verificação.
+- O histórico Git foi importado com `git subtree`.
+- Este repositório agrupador está privado; sua visibilidade pode ser revista separadamente antes de qualquer divulgação pública.
+
+[Voltar ao perfil principal](https://github.com/WellyngtonMolinari)
