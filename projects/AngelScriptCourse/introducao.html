@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso de AngelScript</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="imagens/angelscriptimage.png" type="image/x-icon">
+</head>
+<body>
+    <!-- Botão para alternar entre modos claro e escuro -->
+    <button class="dark-mode-toggle" id="dark-mode-toggle">🌙</button>
+
+    <!-- Botão de Toggle para a Sidebar -->
+    <button class="toggle-btn" id="toggle-sidebar">☰ Menu</button>
+    
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <h3>
+            Navegação do Curso
+            <button class="hide-sidebar-btn" id="hide-sidebar">&lt;</button>
+        </h3>
+        <nav>
+            <a href="#section1">O que é AngelScript?</a>
+            <a href="#section2">História e Evolução do AngelScript</a>
+            <a href="#section3">Características do AngelScript</a>
+            <a href="#section4">Vantagens do AngelScript</a>
+            <a href="#section5">Principais Usos</a>
+        </nav>
+        <h3>Páginas Relacionadas</h3>
+        <a href="index.html">Início</a>
+        <a href="https://github.com/WellyngtonMolinari" target="_blank">Meu Github</a>
+    </div>
+
+    <!-- Conteúdo Principal -->
+    <div class="container" id="main-content">
+        <h1>Curso de AngelScript</h1>
+
+        <!-- Espaço para a imagem -->
+        <div class="image-container">
+            <img src="imagens/angelscriptimage.png" alt="Imagem do Curso">
+        </div>
+
+        <!-- Seção 1 -->
+        <section>
+            <h2 id="section1">O que é AngelScript?</h2>
+            <p>AngelScript é uma linguagem de script embutida, ou seja, uma linguagem de programação projetada para ser incorporada dentro de outra aplicação ou sistema, permitindo que usuários ou desenvolvedores escrevam scripts para controlar ou estender as funcionalidades de uma aplicação. É amplamente utilizada por desenvolvedores que precisam de uma linguagem flexível, segura e fácil de integrar, oferecendo funcionalidades de alto nível para a criação de scripts que interagem com o software principal. AngelScript é similar a C++ em termos de sintaxe, o que facilita a interpretação do código.</p>
+        </section>
+
+        <!-- Seção 2 -->
+        <section>
+            <h2 id="section2">História e Evolução do AngelScript</h2>
+            <p>AngelScript foi criado por Andreas Jönsson em 2003. Inicialmente desenvolvido para ser utilizado em seus próprios projetos de jogos, rapidamente ganhou popularidade entre outros desenvolvedores de jogos devido à sua simplicidade e eficiência.</p>
+            <ul>
+                <li><strong>2003:</strong> Lançamento inicial do AngelScript.</li>
+                <li><strong>2005:</strong> Introdução de funcionalidades mais avançadas, como suporte a objetos e manipulação de strings.</li>
+                <li><strong>2010:</strong> Melhorias na performance e segurança, com a adição de checagens de tipo em tempo de compilação e execução.</li>
+                <li><strong>2015:</strong> Suporte ampliado para plataformas móveis e integração com engines de jogos populares.</li>
+                <li><strong>2020:</strong> Atualizações para melhorar a compatibilidade com novas versões de C++ e adoção de práticas de programação modernas.</li>
+            </ul>
+        </section>
+
+        <!-- Seção 3 -->
+        <section>
+            <h2 id="section3">Características do AngelScript</h2>
+            <ul>
+                <li><strong>Sintaxe Similar ao C++:</strong> Facilita a adoção por programadores que já conhecem C++.</li>
+                <li><strong>Tipagem Forte:</strong> Reduz erros em tempo de execução, permitindo uma maior robustez do código.</li>
+                <li><strong>Gerenciamento de Memória Automático:</strong> Inclui coleta de lixo (garbage collection) para evitar problemas de gerenciamento de memória.</li>
+                <li><strong>Extensibilidade:</strong> Facilmente extensível com funções e objetos definidos pelo usuário.</li>
+                <li><strong>Flexibilidade:</strong> Fácil de modificar e ajustar scripts sem necessidade de recompilar a aplicação.</li>
+            </ul>
+        </section>
+
+        <!-- Seção 4 -->
+        <section>
+            <h2 id="section4">Vantagens do AngelScript</h2>
+            <ul>
+                <li><strong>Fácil Integração:</strong> Projetado para ser facilmente embutido em outros aplicativos, com uma API simples e bem documentada.</li>
+                <li><strong>Performance:</strong> Otimizado para execução rápida, com várias otimizações internas para melhorar a performance.</li>
+                <li><strong>Segurança:</strong> Inclui várias medidas de segurança, como verificação de limites de arrays e checagem de tipos.</li>
+                <li><strong>Comunidade e Suporte:</strong> Possui uma comunidade ativa e suporte contínuo do desenvolvedor principal, Andreas Jönsson.</li>
+                <li><strong>Compatibilidade Multiplataforma:</strong> Suporte para múltiplas plataformas, incluindo Windows, Linux e dispositivos móveis.</li>
+            </ul>
+        </section>
+
+        <!-- Seção 5 -->
+        <section>
+            <h2 id="section5">Programas e Jogos feitos com AngelScript (clicáveis)</h2>
+            <ul>
+                <li><a href="https://www.cafu.de/" target="_blank"><strong><i>Cafu Engine</i></strong></a> - Um motor de jogo multiplataforma usado para criar jogos 3D.</li>
+                <li><a href="https://gemrb.github.io/" target="_blank"><strong><i>GemRB (Game engine made with pre-Rendered Background)</i></strong></a> - Um motor de jogo reimplementando a Infinity Engine da BioWare, usado em jogos como Baldur's Gate e Icewind Dale.</li>
+                <li><a href="https://www.amnesiagame.com/" target="_blank"><strong><i>Amnesia: The Dark Descent</i></strong></a> - Um popular jogo de terror e sobrevivência desenvolvido pela Frictional Games.</li>
+                <li><a href="https://www.wolfire.com/overgrowth" target="_blank"><strong><i>Overgrowth</i></strong></a> - Um jogo de ação e artes marciais desenvolvido pela Wolfire Games.</li>
+                <li><a href="https://www.cityofsteam.com/" target="_blank"><strong><i>City of Steam</i></strong></a> - Um MMORPG steampunk desenvolvido pela Mechanist Games.</li>
+                <li><a href="https://deadisland.deepsilver.com/" target="_blank"><strong><i>Dead Island</i></strong></a> - Um jogo de ação e sobrevivência em primeira pessoa desenvolvido pela Techland.</li>
+                <li><a href="https://www.grimrock.net/" target="_blank"><strong><i>Legend of Grimrock</i></strong></a> - Um jogo de RPG em estilo dungeon crawler desenvolvido pela Almost Human Games.</li>
+                <li><a href="https://www.secretworldlegends.com/" target="_blank"><strong><i>The Secret World</i></strong></a> - Um MMORPG desenvolvido pela Funcom.</li>
+                <li><a href="https://www.heroesofnewerth.com/" target="_blank"><strong><i>Heroes of Newerth</i></strong></a> - Um MOBA (Multiplayer Online Battle Arena) desenvolvido pela S2 Games.</li>
+                <li><a href="https://www.cryengine.com/" target="_blank"><strong><i>CryENGINE</i></strong></a> - Um motor de jogo desenvolvido pela Crytek, utilizado em jogos como Far Cry e a série Crysis.</li>
+                <li><a href="http://www.indiedb.com/games/terra-battle-for-the-outlands" target="_blank"><strong><i>Terra: Battle for the Outlands</i></strong></a> - Um jogo de estratégia em tempo real.</li>
+                <li><a href="https://projectzomboid.com/blog/" target="_blank"><strong><i>Project Zomboid</i></strong></a> - Um jogo de sobrevivência e horror em mundo aberto desenvolvido pela The Indie Stone.</li>
+                <li><a href="https://store.steampowered.com/app/249630/Delver/" target="_blank"><strong><i>Delver</i></strong></a> - Um roguelike em primeira pessoa desenvolvido por Priority Interrupt.</li>
+                <li><a href="https://github.com/steffex/AngelscriptTestFramework" target="_blank"><strong><i>AngelscriptTestFramework</i></strong></a> - Uma estrutura de teste para aplicações e jogos.</li>
+                <li><a href="https://dungeondefenders.com/" target="_blank"><strong><i>Dungeon Defenders</i></strong></a> - Um jogo de ação, defesa de torre e RPG desenvolvido pela Trendy Entertainment.</li>
+                <li><a href="https://atomicgameengine.com/" target="_blank"><strong><i>Atomic Game Engine</i></strong></a> - Um motor de jogo multiplataforma para desenvolvimento de jogos 2D e 3D.</li>
+                <li><a href="http://torque3d.org/" target="_blank"><strong><i>Torque 3D</i></strong></a> - Um motor de jogo desenvolvido pela GarageGames.</li>
+                <li><a href="https://www.eclipseorigins.com/elusion" target="_blank"><strong><i>Elysium Engine</i></strong></a> - Um motor de jogo usado para desenvolver RPGs em 2D.</li>
+                <li><a href="https://www.neoaxis.com/" target="_blank"><strong><i>NeoAxis Engine</i></strong></a> - Um motor de desenvolvimento de jogos 3D e simulações.</li>
+            </ul>
+        </section>
+
+        <!-- Link de Retorno -->
+        <a href="index.html">← Voltar para a página principal</a>
+        
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Wellyngton Molinari. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
