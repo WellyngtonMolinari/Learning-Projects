@@ -1,0 +1,19 @@
+{
+  "destination": "WellyngtonMolinari/Learning-Projects",
+  "visibility": "private",
+  "source_repositories": [
+    "CursoDeGithub",
+    "CursoIngles",
+    "CursoMatematica",
+    "AngelScriptCourse",
+    "TopicosInformatica",
+    "Quiz-Master",
+    "QuizBiblico",
+    "Biblical-Quizz-Game",
+    "InglesAgora",
+    "TemplateCurso",
+    "Brasil"
+  ],
+  "source_repositories_not_found_or_unavailable": [],
+  "history": "git subtree import without --squash"
+}
