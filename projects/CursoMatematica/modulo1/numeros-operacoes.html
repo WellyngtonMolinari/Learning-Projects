@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso de Matemática - Fundamentos</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="icon" href="imagens/faviconcourse.png" type="image/x-icon">
+    <script src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@3.0.3/tsparticles.confetti.bundle.min.js"></script>
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <!-- Botão para alternar entre modos claro e escuro -->
+    <button class="dark-mode-toggle" id="dark-mode-toggle">🌙</button>
+
+    <!-- Botão de Toggle para a Sidebar -->
+    <button class="toggle-btn" id="toggle-sidebar">☰ Menu</button>
+    
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <h3>
+            Navegação do Curso
+            <button class="hide-sidebar-btn" id="hide-sidebar">&lt;</button>
+        </h3>
+        <nav>
+            <a href="#numeros-naturais">Números Naturais</a>
+            <a href="#numeros-inteiros">Números Inteiros</a>
+            <a href="#numeros-racionais">Números Racionais</a>
+            <a href="#numeros-irracionais">Números Irracionais</a>
+            <a href="#numeros-reais">Números Reais</a>
+            <a href="#comparacao">Comparação</a>
+            <a href="#exemplos">Exemplos na Vida Real</a>
+            <a href="#exercicios">Exercícios Propostos</a>
+        </nav>
+        <h3>Páginas Relacionadas</h3>
+        <a href="extras.html">Recursos Adicionais</a>
+        <a href="extras2.html">Materiais Complementares</a>
+    </div>
+
+    <!-- Conteúdo Principal -->
+    <div class="container" id="main-content">
+        <h1>Fundamentos dos Números</h1>
+
+        <!-- Espaço para a imagem -->
+        <div class="image-container">
+            <img src="../imagens/modulo1/fundamentos.jpg" alt="Imagem do Curso">
+        </div>
+        <hr>
+
+        <!-- Sessão de Fundamentos -->
+        <section>
+            <h2 id="numeros-naturais"><strong>1. Números Naturais</strong></h2>
+        <p><strong>Definição:</strong> Os <strong>números naturais</strong> são os números que usamos para contar coisas ou organizar em ordem. Eles começam no zero e seguem com números inteiros positivos, como 0, 1, 2, 3, 4 e assim por diante. Não incluem números negativos ou frações.</p>
+        <p><strong>Exemplo:</strong> <span class="example-number">N = {0, 1, 2, 3, 4, 5, 6, ...}</span></p>
+        <p><strong>Propriedades:</strong></p>
+        <ul>
+            <li><strong>Fechamento:</strong> Quando você soma dois números naturais, o resultado também será um número natural. Ex.:<span class="example-number"> ( 2 + 3 = 5 ).</span></li>
+            <li><strong>Identidade Aditiva:</strong> O número zero é especial na adição, porque ele não muda o valor do outro número. Ex.:<span class="example-number"> ( 5 + 0 = 5 ).</span></li>
+            <li><strong>Não tem inverso multiplicativo:</strong> Isso significa que nem sempre podemos dividir dois números naturais e obter outro número natural. Ex.: <span class="example-number">( 1 ÷ 2 = 0.5, e 0.5 não é um número natural ).</span></li>
+        </ul>
+        <p><strong>Aplicação:</strong> Os números naturais são muito úteis para contar coisas que podemos separar em partes, como o número de maçãs em uma cesta.</p>
+        <hr>
+
+            <h2 id="numeros-inteiros"><strong>2. Números Inteiros</strong></h2>
+            <p><strong>Definição:</strong> Os <strong>números inteiros</strong> incluem todos os números naturais (0, 1, 2, 3, ...), seus opostos negativos (-1, -2, -3, ...) e o zero. Eles não incluem frações ou decimais.</p>
+            <p><strong>Exemplo:</strong> <span class="example-number">Z = {..., -3, -2, -1, 0, 1, 2, 3, ...}</span></p>
+            <p><strong>Propriedades:</strong></p>
+            <ul>
+                <li><strong>Fechamento:</strong> Quando somamos, subtraímos ou multiplicamos dois números inteiros, o resultado sempre será outro número inteiro. Exemplo: <span class="example-number">( -3 + 2 = -1 )</span>.</li>
+                <li><strong>Identidade Aditiva e Multiplicativa:</strong> O número "0" é o elemento neutro na adição, pois não altera o valor do número somado a ele (<span class="example-number">2 + 0 = 2</span>). O número 1 é o elemento neutro na multiplicação, pois multiplicar qualquer número por 1 não altera o valor (<span class="example-number">2 × 1 = 2</span>).</li>
+                <li><strong>Inverso Aditivo:</strong> Para cada número inteiro <span class="example-number">x</span>, existe um número oposto <span class="example-number">-x</span> que, quando somado ao número original, resulta em zero. Exemplo: <span class="example-number">x + (-x) = 0</span>.</li>
+            </ul>
+            <p><strong>Aplicação:</strong> Os números inteiros são úteis em situações que envolvem valores negativos, como por exemplo temperaturas abaixo de 0.</p>
+            <hr>
+        
+            <h2 id="numeros-racionais"><strong>3. Números Racionais</strong></h2>
+            <p><strong>Definição:</strong> Os <strong>números racionais</strong> são aqueles que podem ser expressos como uma fração, ou seja, como a razão entre dois números inteiros. O numerador (a parte de cima da fração) pode ser qualquer número inteiro, e o denominador (a parte de baixo) também é um número inteiro, mas deve ser diferente de zero. Isso inclui frações positivas, negativas e o próprio número zero.</p>
+            <p><strong>Exemplo:</strong> <span class="example-number">Q = { a/b | a ∈ Z, b ∈ Z, b ≠ 0 }</span> (onde "a" e "b" são números inteiros, e "b" não pode ser zero). Alguns exemplos de números racionais são: <span class="example-number">1/2</span> (metade), <span class="example-number">3/4</span> (três quartos), <span class="example-number">-5/2</span> (menos cinco sobre dois).</p>
+
+            <p><strong>Propriedades:</strong></p>
+            <ul>
+                <li><strong>Densidade:</strong> Entre dois números racionais, sempre existe outro número racional. Isso significa que podemos continuar encontrando frações entre dois números indefinidamente. Exemplo: Entre os números <span class="example-number">1/2</span> e <span class="example-number">1/3</span>, podemos encontrar <span class="example-number">5/12</span>, mas também podemos encontrar <span class="example-number">11/24</span>, ou qualquer outra fração entre esses dois valores.</li>
+                <li><strong>Fechamento:</strong> A soma, subtração, multiplicação e divisão (exceto por zero) de dois números racionais sempre resulta em outro número racional. Por exemplo, se somarmos <span class="example-number">2/3</span> e <span class="example-number">3/4</span>, obtemos <span class="example-number">17/12</span>, que é outro número racional.</li>
+                <li><strong>Decimais Finitos ou Repetidos:</strong> Todo número racional pode ser escrito como um decimal que termina (decimal finito) ou como um decimal que se repete em um padrão (decimal periódico). Exemplo de decimal finito: <span class="example-number">1/4 = 0,25</span>. Exemplo de decimal periódico: <span class="example-number">1/3 = 0,333...</span> (onde o 3 se repete infinitamente).</li>
+            </ul>
+            <p><strong>Aplicação:</strong> Números racionais são amplamente usados em nosso cotidiano. Por exemplo:</p>
+            <ul>
+                <li><strong>Medições:</strong> Se você estiver dividindo uma pizza entre amigos, provavelmente usará frações para representar as partes, como "cada pessoa vai comer 1/8 da pizza".</li>
+                <li><strong>Finanças:</strong> Taxas de juros são frequentemente expressas como números racionais. Por exemplo, uma taxa de juros de 1,5% ao mês pode ser representada como a fração <span class="example-number">3/200</span>.</li>
+                <li><strong>Conversões:</strong> Quando convertemos unidades de medida, como quilogramas para gramas, usamos frações. Por exemplo, 1 kg é igual a <span class="example-number">1000/1</span> gramas.</li>
+            </ul>
+            <hr>
+
+            <h2 id="numeros-irracionais"><strong>4. Números Irracionais</strong></h2>
+            <p><strong>Definição:</strong> Os <strong>números irracionais</strong> são números que não podem ser expressos como uma fração exata de dois inteiros. Eles possuem uma expansão decimal infinita e não periódica, ou seja, seus decimais nunca terminam e não seguem um padrão repetitivo.</p>
+            <p><strong>Exemplo:</strong> <span class="example-number">I = {√2, π, e, φ, ...}</span>. Exemplos incluem a raiz quadrada de 2 (<span class="example-number">√2 ≈ 1,41421...</span>), o número π (<span class="example-number">π ≈ 3,14159...</span>), o número de Euler (<span class="example-number">e ≈ 2,71828...</span>), e a razão áurea (<span class="example-number">φ ≈ 1,61803...</span>).</p>
+
+            <p><strong>Propriedades:</strong></p>
+            <ul>
+                <li><strong>Infinidade não periódica:</strong> Os números irracionais possuem casas decimais infinitas e não repetitivas. Por exemplo, o número π continua infinitamente: <span class="example-number">π = 3,14159265358979...</span>, e nunca segue um padrão repetitivo.</li>
+                <li><strong>Não podem ser expressos como frações:</strong> Diferente dos números racionais, os irracionais não podem ser representados como <span class="example-number">a/b</span>, onde <span class="example-number">a</span> e <span class="example-number">b</span> são inteiros.</li>
+                <li><strong>Fechamento para adição e multiplicação:</strong> A soma ou multiplicação de dois números irracionais nem sempre resulta em um número irracional. Por exemplo, <span class="example-number">√2 + (-√2) = 0</span> (um número racional), mas <span class="example-number">√2 × √2 = 2</span> (um número inteiro).</li>
+            </ul>
+
+            <p><strong>Aplicação:</strong> Números irracionais aparecem em muitas áreas da matemática, ciência e engenharia, incluindo:</p>
+            <ul>
+                <li><strong>Cálculo de áreas e perímetros de círculos:</strong> O número <span class="example-number">π</span> é essencial para calcular a área e o perímetro de círculos. Por exemplo, a área de um círculo com raio de 1 metro é <span class="example-number">π m²</span>.</li>
+                <li><strong>Fenômenos naturais:</strong> O número <span class="example-number">e</span> é utilizado em cálculos de crescimento exponencial, como o crescimento populacional e o decaimento radioativo.</li>
+                <li><strong>Arquitetura e design:</strong> A razão áurea (<span class="example-number">φ</span>) é frequentemente usada em proporções estéticas, como na construção de edifícios e na arte.</li>
+            </ul>
+            <hr>
+
+            <h2 id="numeros-reais"><strong>5. Números Reais</strong></h2>
+        <p><strong>Definição:</strong> Os <strong>números reais</strong> incluem todos os números que podem ser representados na reta numérica. Isso abrange os números racionais (frações) e os números irracionais, que não podem ser expressos como uma fração de dois inteiros. Em outras palavras, os números reais são qualquer número que pode ser escrito com uma parte decimal.</p>
+        <p><strong>Exemplo:</strong> <span class="example-number">R = {..., -2,5, -√2, 0, 1, π, 3,1415...}</span>. Exemplos incluem números como 1, -3/2, √2 (raiz quadrada de 2), e π (pi).</p>
+
+        <p><strong>Propriedades:</strong></p>
+        <ul>
+            <li><strong>Completo:</strong> A principal característica dos números reais é que eles preenchem completamente a reta numérica. Ou seja, qualquer ponto na reta pode ser representado por um número real, seja ele racional ou irracional. Por exemplo, entre 1 e 2, além das frações como 1/2, também existem números irracionais como √2.</li>
+            <li><strong>Inclui números irracionais:</strong> Números irracionais são aqueles que não podem ser expressos como uma fração, e têm decimais infinitos não periódicos. Exemplos de números irracionais são π (pi ≈ 3,14159...) e √2 (raiz de 2 ≈ 1,414...). Esses números não podem ser escritos como frações simples e seus decimais nunca terminam nem se repetem em um padrão.</li>
+            <li><strong>Fechamento:</strong> Como os números racionais, os números reais também são fechados para adição, subtração, multiplicação e divisão (exceto divisão por zero). Por exemplo, somar √2 e 3 resulta em outro número real: 3 + √2 ≈ 4,414.</li>
+        </ul>
+
+        <p><strong>Aplicação:</strong> Os números reais são utilizados em praticamente todas as situações de medição no mundo físico, como:
+        <ul>
+            <li><strong>Medição de comprimento:</strong> Se você medir a altura de uma pessoa, pode obter um número real como 1,75 metros.</li>
+            <li><strong>Áreas e volumes:</strong> Para calcular a área de um círculo, utilizamos π. Se o raio do círculo é 1 metro, a área será <span class="example-number">π m²</span>, ou aproximadamente <span class="example-number">3,14159 m²</span>.</li>
+            <li><strong>Física:</strong> Muitos fenômenos físicos, como velocidade, aceleração, e energia, são descritos com números reais, inclusive números irracionais como √2 e π em fórmulas matemáticas.</li>
+        </ul>
+        <hr>
+
+        <h2 id="comparacao"><strong>6. Comparação Entre Números Naturais, Inteiros, Racionais e Irracionais</strong></h2>
+        <p>Os números naturais, inteiros, racionais e irracionais fazem parte do conjunto de números que usamos no dia a dia, mas possuem algumas diferenças importantes em termos de suas propriedades e usos. A tabela abaixo resume essas diferenças:</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Propriedade</th>
+                    <th>Números Naturais</th>
+                    <th>Números Inteiros</th>
+                    <th>Números Racionais</th>
+                    <th>Números Irracionais</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Representação</strong></td>
+                    <td>{0, 1, 2, 3, ...}</td>
+                    <td>{..., -2, -1, 0, 1, 2, ...}</td>
+                    <td><span class="example-number">a/b</span>, onde <span class="example-number">a</span> e <span class="example-number">b</span> são inteiros e <span class="example-number">b ≠ 0</span></td>
+                    <td>Decimais infinitos e não periódicos, como √2, π</td>
+                </tr>
+                <tr>
+                    <td><strong>Contém números negativos?</strong></td>
+                    <td>Não</td>
+                    <td>Sim</td>
+                    <td>Sim</td>
+                    <td>Sim</td>
+                </tr>
+                <tr>
+                    <td><strong>Contém frações?</strong></td>
+                    <td>Não</td>
+                    <td>Não</td>
+                    <td>Sim</td>
+                    <td>Não</td>
+                </tr>
+                <tr>
+                    <td><strong>Operações fechadas?</strong></td>
+                    <td>Sim (para adição e multiplicação)</td>
+                    <td>Sim (para adição, subtração e multiplicação)</td>
+                    <td>Sim (para adição, subtração, multiplicação e divisão, exceto por zero)</td>
+                    <td>Não sempre (adição e multiplicação podem gerar números racionais ou irracionais)</td>
+                </tr>
+                <tr>
+                    <td><strong>Decimais</strong></td>
+                    <td>Não tem decimais</td>
+                    <td>Não tem decimais</td>
+                    <td>Finitos ou periódicos</td>
+                    <td>Infinitos e não repetitivos</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p><strong>Explicação detalhada:</strong></p>
+        <ul>
+            <li><strong>Representação:</strong> Os <strong>números naturais</strong> são inteiros positivos usados para contar. Os <strong>números inteiros</strong> incluem negativos, e os <strong>racionais</strong> são frações de inteiros. Os <strong>irracionais</strong> são números com decimais infinitos, como <span class="example-number">π</span> e <span class="example-number">√2</span>.</li>
+
+            <li><strong>Números negativos:</strong> Apenas os <strong>números inteiros</strong>, <strong>racionais</strong> e <strong>irracionais</strong> podem ser negativos, enquanto os <strong>naturais</strong> começam do zero.</li>
+
+            <li><strong>Frações:</strong> Os <strong>números racionais</strong> podem ser expressos como frações (<span class="example-number">a/b</span>), mas os <strong>irracionais</strong> não.</li>
+
+            <li><strong>Operações fechadas:</strong> Somar, subtrair ou multiplicar números do mesmo conjunto resulta, em geral, em um número do mesmo conjunto. No entanto, a soma ou multiplicação de dois <strong>irracionais</strong> pode resultar em um racional, como no caso de <span class="example-number">√2 × √2 = 2</span>.</li>
+
+            <li><strong>Decimais:</strong> Os <strong>números racionais</strong> têm decimais finitos ou repetitivos, enquanto os <strong>irracionais</strong> têm decimais infinitos e não repetitivos.</li>
+        </ul>
+        <hr>
+
+        <h2 id="exemplos"><strong>7. Exemplos de Aplicações na Vida Real</strong></h2>
+        <p>Os números que usamos em diferentes contextos do dia a dia podem ser classificados em naturais, inteiros, racionais, irracionais e reais. Cada tipo de número é adequado para uma situação específica. Abaixo estão exemplos de como cada conjunto de números é aplicado em cenários práticos.</p>
+        <ul>
+            <li><strong>Números Naturais:</strong> 
+                <p>Os números naturais são utilizados para contar e descrever quantidades inteiras e positivas, sem frações ou decimais.</p>
+                <ul>
+                    <li><strong>Contagem de pessoas:</strong> Em uma sala de aula, podemos contar o número de alunos presentes, como 25 alunos.</li>
+                    <li><strong>Inventário:</strong> No estoque de uma loja, números naturais são usados para contar quantos produtos estão disponíveis, como 100 unidades de um determinado item.</li>
+                    <li><strong>Pontos em jogos:</strong> Em um jogo de futebol, os pontos são representados por números naturais. Por exemplo, o placar final pode ser 3 a 1.</li>
+                </ul>
+            </li>
+
+            <li><strong>Números Inteiros:</strong> 
+                <p>Os números inteiros, que incluem números negativos e zero, são usados para representar mudanças e diferenças em contextos que podem envolver quantidades abaixo de zero.</p>
+                <ul>
+                    <li><strong>Temperaturas:</strong> Em lugares frios, a temperatura pode ser negativa, como -5°C em um dia de inverno.</li>
+                    <li><strong>Saldo bancário:</strong> Se o saldo da sua conta bancária está negativo, ele pode ser representado por um número inteiro, como -200 reais, indicando que você está em dívida.</li>
+                    <li><strong>Datas:</strong> Quando calculamos a diferença entre anos, como ao falar de antes de Cristo (AC) e depois de Cristo (DC), usamos números inteiros. Por exemplo, 500 AC e 2024 DC.</li>
+                </ul>
+            </li>
+
+            <li><strong>Números Racionais:</strong> 
+                <p>Os números racionais são usados quando precisamos de precisão e de medições que envolvem frações ou decimais.</p>
+                <ul>
+                    <li><strong>Pesagem de alimentos:</strong> Se você vai comprar 1,5 kg de frutas, está utilizando um número racional, pois 1,5 é uma fração (3/2).</li>
+                    <li><strong>Divisão de uma conta:</strong> Ao dividir o valor de uma conta de restaurante entre amigos, cada pessoa pode pagar uma fração do total, como ⅓ ou ¼ da conta.</li>
+                    <li><strong>Taxas de juros:</strong> Em finanças, as taxas de juros são geralmente expressas em números racionais. Por exemplo, uma taxa de 2,5% ao mês é um número racional (2,5/100).</li>
+                </ul>
+            </li>
+
+            <li><strong>Números Irracionais:</strong> 
+                <p>Os números irracionais aparecem em situações onde não podemos representar a medida com uma fração simples, e seus decimais são infinitos e não periódicos.</p>
+                <ul>
+                    <li><strong>Medição de diagonais:</strong> A diagonal de um quadrado com lados de 1 metro é aproximadamente 1,414 metros, representada pelo número irracional √2.</li>
+                    <li><strong>Cálculos envolvendo o círculo:</strong> Para calcular a circunferência de um círculo, usamos o número irracional π (pi), que é aproximadamente 3,14159...</li>
+                    <li><strong>Constantes da natureza:</strong> Muitas constantes físicas, como a constante de Planck, são irracionais, e seus valores são aproximados para cálculos práticos.</li>
+                </ul>
+            </li>
+
+            <li><strong>Números Reais:</strong> 
+                <p>Os números reais englobam todos os números naturais, inteiros, racionais e irracionais, sendo usados para representar praticamente qualquer quantidade mensurável no mundo real.</p>
+                <ul>
+                    <li><strong>Distâncias e medidas:</strong> Para medir distâncias, como 3,75 metros ou √2 metros, usamos números reais. Essas medidas podem ser frações exatas ou aproximações.</li>
+                    <li><strong>Análises financeiras:</strong> Saldo bancário, taxas de câmbio, e valores de mercado são representados por números reais, incluindo frações e decimais.</li>
+                    <li><strong>Geometria e física:</strong> Muitas fórmulas geométricas e físicas, como o cálculo de áreas, volumes ou forças, utilizam números reais para representar quantidades exatas ou aproximadas.</li>
+                </ul>
+            </li>
+        </ul>
+        <hr>
+
+            <h2 id="exercicios"><strong>8. Exercícios Propostos (Quiz)</strong></h2>
+            <div class="quiz-container">
+                <form id="quiz-form">
+                    <!-- Pergunta 1 -->
+                    <div class="quiz-question">
+                        <p><strong>1. Classificação: Diga se os números a seguir são naturais, inteiros ou racionais:</strong></p>
+                        <div class="quiz-answer">
+                            <label for="q1">7:</label>
+                            <select id="q1" onchange="startTimer()">
+                                <option value="">Selecione</option>
+                                <option value="natural">Natural</option>
+                                <option value="inteiro">Inteiro</option>
+                                <option value="racional">Racional</option>
+                            </select>
+                        </div>
+                        <div class="quiz-answer">
+                            <label for="q2">-4:</label>
+                            <select id="q2" onchange="startTimer()">
+                                <option value="">Selecione</option>
+                                <option value="natural">Natural</option>
+                                <option value="inteiro">Inteiro</option>
+                                <option value="racional">Racional</option>
+                            </select>
+                        </div>
+                        <div class="quiz-answer">
+                            <label for="q3">5/3:</label>
+                            <select id="q3" onchange="startTimer()">
+                                <option value="">Selecione</option>
+                                <option value="natural">Natural</option>
+                                <option value="inteiro">Inteiro</option>
+                                <option value="racional">Racional</option>
+                            </select>
+                        </div>
+                        <div class="quiz-answer">
+                            <label for="q4">0:</label>
+                            <select id="q4" onchange="startTimer()">
+                                <option value="">Selecione</option>
+                                <option value="natural">Natural</option>
+                                <option value="inteiro">Inteiro</option>
+                                <option value="racional">Racional</option>
+                            </select>
+                        </div>
+                    </div>
+            
+                    <!-- Pergunta 2 -->
+                    <div class="quiz-question">
+                        <p><strong>2. Operações com Inteiros: Resolva as operações:</strong></p>
+                        <div class="quiz-answer">
+                            <label for="q5">7 + (-3) =</label>
+                            <input type="number" id="q5" placeholder="Digite sua resposta" onchange="startTimer()">
+                        </div>
+                        <div class="quiz-answer">
+                            <label for="q6">-2 × 5 =</label>
+                            <input type="number" id="q6" placeholder="Digite sua resposta" onchange="startTimer()">
+                        </div>
+                        <div class="quiz-answer">
+                            <label for="q7">(-10) - (-4) =</label>
+                            <input type="number" id="q7" placeholder="Digite sua resposta" onchange="startTimer()">
+                        </div>
+                    </div>
+            
+                    <!-- Pergunta 3 -->
+                    <div class="quiz-question">
+                        <p><strong>3. Conversão de Racionais para Decimais:</strong></p>
+                        <div class="quiz-answer">
+                            <label for="q8">1/4 =</label>
+                            <input type="text" id="q8" placeholder="Digite sua resposta" onchange="startTimer()">
+                        </div>
+                        <div class="quiz-answer">
+                            <label for="q9">2/3 =</label>
+                            <input type="text" id="q9" placeholder="Digite sua resposta" onchange="startTimer()">
+                        </div>
+                    </div>
+            
+                    <button type="button" class="quiz-btn" onclick="submitQuiz()">Submeter Respostas</button>
+                </form>
+            
+                <div id="quiz-result"></div>
+                <p id="timer">Tempo: 0 segundos</p>
+            </div>
+
+        </section>
+    </div>
+
+    <script src="../scripts.js"></script>
+    <script>
+    let timerStarted = false;
+    let startTime, timerInterval;
+
+    // Função para iniciar o contador de tempo
+    function startTimer() {
+        if (!timerStarted) {
+            timerStarted = true;
+            startTime = Date.now();
+            timerInterval = setInterval(updateTimer, 1000);
+        }
+    }
+
+    function updateTimer() {
+        const elapsedTime = Math.floor((Date.now() - startTime) / 1000);
+        document.getElementById('timer').textContent = `Tempo: ${elapsedTime} segundos`;
+    }
+
+    function submitQuiz() {
+        clearInterval(timerInterval); // Parar o cronômetro
+
+        // Respostas corretas
+        const correctAnswers = {
+            q1: 'natural',
+            q2: 'inteiro',
+            q3: 'racional',
+            q4: 'inteiro',
+            q5: '4',
+            q6: '-10',
+            q7: '-6',
+            q8: '0.25',
+            q9: '0.666'
+        };
+
+        let score = 0;
+        let totalQuestions = 9;
+        let wrongAnswers = [];
+
+        // Verificar respostas e marcar as erradas
+        for (let question in correctAnswers) {
+            let userAnswer = document.getElementById(question).value.trim().toLowerCase();
+            let correctAnswer = correctAnswers[question].toString().toLowerCase();
+
+            if (userAnswer === correctAnswer) {
+                score++;
+                document.getElementById(question).style.backgroundColor = 'lightgreen'; // Marcar como correto
+            } else {
+                wrongAnswers.push(question);
+                document.getElementById(question).style.backgroundColor = 'lightcoral'; // Marcar como incorreto
+            }
+        }
+
+        // Exibir resultado dinamicamente com coloração
+        const resultElement = document.getElementById('quiz-result');
+        if (score === totalQuestions) {
+            resultElement.textContent = `Parabéns! Você acertou todas as ${totalQuestions} questões!`;
+            resultElement.style.color = 'green';
+            confetti(); // Celebrar com confetes se acertou tudo
+        } else {
+            resultElement.textContent = `Você acertou ${score} de ${totalQuestions} questões. Tente novamente!`;
+            resultElement.style.color = 'red';
+        }
+
+        // Mostrar quais respostas estão incorretas
+        if (wrongAnswers.length > 0) {
+            let wrongList = wrongAnswers.map(q => `Questão ${q.slice(1)} está incorreta.`).join("\n");
+            // alert(wrongList); // Mostra um alerta com as respostas erradas
+        }
+    }
+
+    </script>
+</body>
+</html>

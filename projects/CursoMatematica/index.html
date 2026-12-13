@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso de Matemática</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="imagens/favicon.png" type="image/x-icon">
+    <script src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@3.0.3/tsparticles.confetti.bundle.min.js"></script>
+    <link rel="manifest" href="manifest.json">
+    <script src="translate.js"></script>
+</head>
+<body>
+    <!-- Botão para alternar entre modos claro e escuro -->
+    <button class="dark-mode-toggle" id="dark-mode-toggle">🌙</button>
+
+    <button id="install-button" style="display: none;">Install App!</button>
+    <!-- Botão de Toggle para a Sidebar -->
+    <button class="toggle-btn" id="toggle-sidebar">☰ Menu</button>
+    
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <h3>
+            Navegação
+            <button class="hide-sidebar-btn" id="hide-sidebar">&lt;</button>
+        </h3>
+        <nav>
+            <!-- Links de navegação a serem preenchidos -->
+        </nav>
+    </div>
+
+    <!-- Conteúdo Principal -->
+    <div class="container" id="main-content">
+    <h1>Curso de Matemática - Nível 1: Fundamentos Básicos</h1>
+
+    <!-- Espaço para a imagem -->
+    <div class="image-container">
+        <img src="imagens/math-basics.jpg" alt="Fundamentos Matemáticos">
+    </div>
+    <hr>
+
+    <!-- Módulo 1 -->
+    <section id="module1">
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar1"></div>
+            <div class="progress-text" id="progress-text1">0% concluído</div>
+        </div>
+        <h2><strong>Módulo 1: Números e Operações Básicas</strong></h2>
+        <p>Este módulo introduz os conceitos de números e operações fundamentais, como adição, subtração, multiplicação e divisão.</p>
+        <ul>
+            <li><a href="modulo1/numeros-operacoes.html"><strong>Números: Naturais, Inteiros e Racionais</strong></a></li>
+            <li><a href="modulo1/operacoes.html"><strong>Operações: Adição, Subtração, Multiplicação e Divisão</strong></a></li>
+            <li><a href="modulo1/propriedades-operacoes.html"><strong>Propriedades das Operações</strong></a></li>
+            <li><a href="modulo1/problemas-simples.html"><strong>Resolução de Problemas Simples</strong></a></li>
+        </ul>
+    </section>
+    <hr>
+
+    <!-- Módulo 2 -->
+    <section id="module2">
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar2"></div>
+            <div class="progress-text" id="progress-text2">0% concluído</div>
+        </div>
+        <h2><strong>Módulo 2: Frações, Decimais e Porcentagem</strong></h2>
+        <p>Este módulo aborda o entendimento e as operações com frações, decimais e porcentagens, essenciais para o uso cotidiano da matemática.</p>
+        <ul>
+            <li><a href="modulo2/fracoes.html"><strong>Frações: Conceito e Operações</strong></a></li>
+            <li><a href="modulo2/decimais.html"><strong>Decimais: Conversão e Operações</strong></a></li>
+            <li><a href="modulo2/porcentagem.html"><strong>Porcentagens: Cálculo e Aplicação</strong></a></li>
+            <li><a href="modulo2/proporcao-regra-de-tres.html"><strong>Proporção e Regra de Três</strong></a></li>
+        </ul>
+    </section>
+    <hr>
+
+    <!-- Módulo 3 -->
+    <section id="module3">
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar3"></div>
+            <div class="progress-text" id="progress-text3">0% concluído</div>
+        </div>
+        <h2><strong>Módulo 3: Medidas e Geometria Básica</strong></h2>
+        <p>Neste módulo, exploramos as principais unidades de medida, além de conceitos básicos de geometria plana.</p>
+        <ul>
+            <li><a href="modulo3/unidades-medida.html"><strong>Unidades de Medida e Conversão</strong></a></li>
+            <li><a href="modulo3/figuras-geometricas.html"><strong>Figuras Geométricas: Perímetro e Área</strong></a></li>
+            <li><a href="modulo3/volume.html"><strong>Cálculo de Volume</strong></a></li>
+        </ul>
+    </section>
+    <hr>
+
+    <!-- Módulo 4 -->
+    <section id="module4">
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar4"></div>
+            <div class="progress-text" id="progress-text4">0% concluído</div>
+        </div>
+        <h2><strong>Módulo 4: Introdução à Álgebra</strong></h2>
+        <p>O módulo de introdução à álgebra explora expressões algébricas simples e a resolução de equações de 1º grau.</p>
+        <ul>
+            <li><a href="modulo4/expressoes-algebricas.html"><strong>Expressões Algébricas Simples</strong></a></li>
+            <li><a href="modulo4/equacoes-1-grau.html"><strong>Equações de 1º Grau</strong></a></li>
+            <li><a href="modulo4/uso-letras-numeros.html"><strong>Uso de Letras para Representar Números</strong></a></li>
+            <li><a href="modulo4/problemas-equacoes.html"><strong>Resolução de Problemas com Equações</strong></a></li>
+        </ul>
+    </section>
+    <hr>
+
+    <!-- Módulo 5 -->
+    <section id="module5">
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar5"></div>
+            <div class="progress-text" id="progress-text5">0% concluído</div>
+        </div>
+        <h2><strong>Módulo 5: Potências e Raízes</strong></h2>
+        <p>Este módulo explora o conceito de potências, raízes e suas propriedades.</p>
+        <ul>
+            <li><a href="modulo5/potencias.html"><strong>Definição e Propriedades de Potências</strong></a></li>
+            <li><a href="modulo5/raizes.html"><strong>Raízes Quadradas e Cúbicas</strong></a></li>
+            <li><a href="modulo5/operacoes-potencias.html"><strong>Operações com Potências e Raízes</strong></a></li>
+        </ul>
+    </section>
+    <hr>
+
+    <!-- Módulo 6 -->
+    <section id="module6">
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar6"></div>
+            <div class="progress-text" id="progress-text6">0% concluído</div>
+        </div>
+        <h2><strong>Módulo 6: Equações e Inequações</strong></h2>
+        <p>Estudo aprofundado de equações de 2º grau, inequações e sistemas de equações.</p>
+        <ul>
+            <li><a href="modulo6/equacoes-2-grau.html"><strong>Equações de 2º Grau: Resolução e Aplicações</strong></a></li>
+            <li><a href="modulo6/inequacoes.html"><strong>Inequações: Conceitos e Resolução</strong></a></li>
+            <li><a href="modulo6/sistemas-equacoes.html"><strong>Sistemas de Equações Lineares</strong></a></li>
+        </ul>
+    </section>
+    <hr>
+
+    <!-- Módulo 7 -->
+    <section id="module7">
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar7"></div>
+            <div class="progress-text" id="progress-text7">0% concluído</div>
+        </div>
+        <h2><strong>Módulo 7: Geometria Plana e Espacial</strong></h2>
+        <p>Este módulo explora conceitos de geometria plana e espacial, incluindo cálculo de áreas e volumes.</p>
+        <ul>
+            <li><a href="modulo7/geometria-plana.html"><strong>Geometria Plana: Triângulos e Polígonos</strong></a></li>
+            <li><a href="modulo7/teorema-pitagoras.html"><strong>Teorema de Pitágoras</strong></a></li>
+            <li><a href="modulo7/geometria-espacial.html"><strong>Geometria Espacial: Cálculo de Volumes</strong></a></li>
+        </ul>
+    </section>
+    <hr>
+
+    <!-- Módulo 8 -->
+    <section id="module8">
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar8"></div>
+            <div class="progress-text" id="progress-text8">0% concluído</div>
+        </div>
+        <h2><strong>Módulo 8: Funções</strong></h2>
+        <p>Introdução ao conceito de funções matemáticas, suas representações gráficas e aplicações.</p>
+        <ul>
+            <li><a href="modulo8/conceito-funcao.html"><strong>O que é uma Função?</strong></a></li>
+            <li><a href="modulo8/funcao-1-grau.html"><strong>Funções do 1º Grau</strong></a></li>
+            <li><a href="modulo8/funcao-2-grau.html"><strong>Funções do 2º Grau</strong></a></li>
+            <li><a href="modulo8/graficos-funcao.html"><strong>Gráficos de Funções</strong></a></li>
+        </ul>
+    </section>
+    <hr>
+
+    <!-- Módulo 9 -->
+    <section id="module9">
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar9"></div>
+            <div class="progress-text" id="progress-text9">0% concluído</div>
+        </div>
+        <h2><strong>Módulo 9: Trigonometria</strong></h2>
+        <p>Estudo das funções trigonométricas e suas aplicações em problemas de geometria.</p>
+        <ul>
+            <li><a href="modulo9/seno-cosseno.html"><strong>Seno, Cosseno e Tangente</strong></a></li>
+            <li><a href="modulo9/circulo-trigonometrico.html"><strong>Círculo Trigonométrico</strong></a></li>
+            <li><a href="modulo9/equacoes-trigonometricas.html"><strong>Resolução de Equações Trigonométricas</strong></a></li>
+        </ul>
+    </section>
+    <hr>
+
+    <!-- Módulo 10 -->
+    <section id="module10">
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar10"></div>
+            <div class="progress-text" id="progress-text10">0% concluído</div>
+        </div>
+        <h2><strong>Módulo 10: Funções Exponenciais e Logarítmicas</strong></h2>
+        <p>Introdução às funções exponenciais e logarítmicas e suas propriedades.</p>
+        <ul>
+            <li><a href="modulo10/funcao-exponencial.html"><strong>Função Exponencial: Definição e Propriedades</strong></a></li>
+            <li><a href="modulo10/funcao-logaritmica.html"><strong>Função Logarítmica: Definição e Propriedades</strong></a></li>
+            <li><a href="modulo10/equacoes-exponenciais-logaritmicas.html"><strong>Resolução de Equações Exponenciais e Logarítmicas</strong></a></li>
+        </ul>
+    </section>
+    <hr>
+
+    <!-- Módulo 11 -->
+    <section id="module11">
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar11"></div>
+            <div class="progress-text" id="progress-text11">0% concluído</div>
+        </div>
+        <h2><strong>Módulo 11: Geometria Analítica</strong></h2>
+        <p>Estudo das formas geométricas no plano cartesiano, como retas, circunferências e outros elementos geométricos.</p>
+        <ul>
+            <li><a href="modulo11/plano-cartesiano.html"><strong>Coordenadas no Plano Cartesiano</strong></a></li>
+            <li><a href="modulo11/equacao-reta.html"><strong>Equação da Reta</strong></a></li>
+            <li><a href="modulo11/equacao-circulo.html"><strong>Equação da Circunferência</strong></a></li>
+        </ul>
+    </section>
+    <hr>
+
+    <!-- Módulo 12 -->
+    <section id="module12">
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar12"></div>
+            <div class="progress-text" id="progress-text12">0% concluído</div>
+        </div>
+        <h2><strong>Módulo 12: Probabilidade e Estatística</strong></h2>
+        <p>Conceitos básicos de probabilidade e estatística, essenciais para análise de dados e tomadas de decisão.</p>
+        <ul>
+            <li><a href="modulo12/probabilidade.html"><strong>Introdução à Probabilidade</strong></a></li>
+            <li><a href="modulo12/analise-combinatoria.html"><strong>Análise Combinatória</strong></a></li>
+            <li><a href="modulo12/estatistica-basica.html"><strong>Estatística Básica: Média, Mediana e Moda</strong></a></li>
+        </ul>
+    </section>
+    <hr>
+
+    <!-- Módulo 13 -->
+    <section id="module13">
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar13"></div>
+            <div class="progress-text" id="progress-text13">0% concluído</div>
+        </div>
+        <h2><strong>Módulo 13: Matrizes e Determinantes</strong></h2>
+        <p>Este módulo aborda os conceitos de matrizes e determinantes, incluindo operações básicas e aplicações.</p>
+        <ul>
+            <li><a href="modulo13/introducao-matrizes.html"><strong>Introdução às Matrizes</strong></a></li>
+            <li><a href="modulo13/operacoes-matrizes.html"><strong>Operações com Matrizes</strong></a></li>
+            <li><a href="modulo13/determinantes.html"><strong>Determinantes: Cálculo e Propriedades</strong></a></li>
+            <li><a href="modulo13/sistemas-lineares.html"><strong>Resolução de Sistemas Lineares com Matrizes</strong></a></li>
+        </ul>
+    </section>
+    <hr>
+
+    <!-- Módulo 14 -->
+    <section id="module14">
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar14"></div>
+            <div class="progress-text" id="progress-text14">0% concluído</div>
+        </div>
+        <h2><strong>Módulo 14: Cálculo Diferencial - Derivadas</strong></h2>
+        <p>Introdução ao cálculo diferencial, com foco no conceito de derivadas e suas aplicações.</p>
+        <ul>
+            <li><a href="modulo14/conceito-derivada.html"><strong>O que é uma Derivada?</strong></a></li>
+            <li><a href="modulo14/regras-derivacao.html"><strong>Regras de Derivação</strong></a></li>
+            <li><a href="modulo14/derivadas-aplicacoes.html"><strong>Aplicações de Derivadas</strong></a></li>
+        </ul>
+    </section>
+    <hr>
+
+    <!-- Módulo 15 -->
+    <section id="module15">
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar15"></div>
+            <div class="progress-text" id="progress-text15">0% concluído</div>
+        </div>
+        <h2><strong>Módulo 15: Cálculo Integral - Integrais</strong></h2>
+        <p>Estudo do cálculo integral, com foco em integrais definidas e indefinidas, além de suas aplicações.</p>
+        <ul>
+            <li><a href="modulo15/conceito-integral.html"><strong>O que é uma Integral?</strong></a></li>
+            <li><a href="modulo15/regras-integracao.html"><strong>Regras de Integração</strong></a></li>
+            <li><a href="modulo15/integrais-aplicacoes.html"><strong>Aplicações de Integrais</strong></a></li>
+        </ul>
+    </section>
+    <hr>
+
+    <!-- Módulo 16 -->
+    <section id="module16">
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar16"></div>
+            <div class="progress-text" id="progress-text16">0% concluído</div>
+        </div>
+        <h2><strong>Módulo 16: Álgebra Linear</strong></h2>
+        <p>Estudo de vetores, espaços vetoriais, transformações lineares e autovalores, com aplicações práticas em diversas áreas.</p>
+        <ul>
+            <li><a href="modulo16/vetores.html"><strong>Vetores: Operações e Aplicações</strong></a></li>
+            <li><a href="modulo16/espacos-vetoriais.html"><strong>Espaços Vetoriais</strong></a></li>
+            <li><a href="modulo16/autovalores-autovetores.html"><strong>Autovalores e Autovetores</strong></a></li>
+        </ul>
+    </section>
+    <hr>
+
+    <!-- Módulo 17 -->
+    <section id="module17">
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar17"></div>
+            <div class="progress-text" id="progress-text17">0% concluído</div>
+        </div>
+        <h2><strong>Módulo 17: Equações Diferenciais</strong></h2>
+        <p>Introdução às equações diferenciais ordinárias, suas soluções e aplicações.</p>
+        <ul>
+            <li><a href="modulo17/introducao-equacoes-diferenciais.html"><strong>Introdução às Equações Diferenciais</strong></a></li>
+            <li><a href="modulo17/solucoes-equacoes-diferenciais.html"><strong>Soluções de Equações Diferenciais</strong></a></li>
+            <li><a href="modulo17/aplicacoes-equacoes-diferenciais.html"><strong>Aplicações Práticas das Equações Diferenciais</strong></a></li>
+        </ul>
+    </section>
+    <hr>
+
+    <!-- Módulo 18 -->
+    <section id="module18">
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar18"></div>
+            <div class="progress-text" id="progress-text18">0% concluído</div>
+        </div>
+        <h2><strong>Módulo 18: Cálculo Numérico</strong></h2>
+        <p>Este módulo aborda os métodos numéricos utilizados para resolver problemas matemáticos complexos que não possuem soluções analíticas exatas.</p>
+        <ul>
+            <li><a href="modulo18/metodos-bissecao.html"><strong>Método da Bisseção</strong></a></li>
+            <li><a href="modulo18/metodos-interpolacao.html"><strong>Métodos de Interpolação</strong></a></li>
+            <li><a href="modulo18/metodos-integracao-numerica.html"><strong>Métodos de Integração Numérica</strong></a></li>
+        </ul>
+    </section>
+    <hr>
+
+    <!-- Módulo 19 -->
+    <section id="module19">
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar19"></div>
+            <div class="progress-text" id="progress-text19">0% concluído</div>
+        </div>
+        <h2><strong>Módulo 19: Análise Real</strong></h2>
+        <p>Estudo de limites, continuidade e funções reais, abordando rigorosamente os fundamentos do cálculo.</p>
+        <ul>
+            <li><a href="modulo19/limites.html"><strong>Limites: Conceitos e Aplicações</strong></a></li>
+            <li><a href="modulo19/continuidade.html"><strong>Continuidade de Funções</strong></a></li>
+            <li><a href="modulo19/teoremas-analisereal.html"><strong>Teoremas Fundamentais da Análise Real</strong></a></li>
+        </ul>
+    </section>
+    <hr>
+
+    <!-- Módulo 20 -->
+    <section id="module20">
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar20"></div>
+            <div class="progress-text" id="progress-text20">0% concluído</div>
+        </div>
+        <h2><strong>Módulo 20: Análise Complexa</strong></h2>
+        <p>Estudo das funções de variáveis complexas, com ênfase em integrais e derivadas no plano complexo.</p>
+        <ul>
+            <li><a href="modulo20/numeros-complexos.html"><strong>Números Complexos</strong></a></li>
+            <li><a href="modulo20/funcoes-complexas.html"><strong>Funções de Variáveis Complexas</strong></a></li>
+            <li><a href="modulo20/integrais-complexas.html"><strong>Integrais no Plano Complexo</strong></a></li>
+        </ul>
+    </section>
+    <hr>
+
+
+</div>
+
+    <footer>
+        <p>&copy; 2024 Wellyngton Molinari. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="scripts.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', (event) => {
+          if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('/service-worker.js').then(registration => {
+              console.log('ServiceWorker registration successful with scope: ', registration.scope);
+            }, err => {
+              console.log('ServiceWorker registration failed: ', err);
+            });
+          }
+
+          let deferredPrompt;
+
+          window.addEventListener('beforeinstallprompt', (e) => {
+            console.log('beforeinstallprompt event fired');
+            e.preventDefault();
+            deferredPrompt = e;
+            const installButton = document.querySelector('#install-button');
+            if (installButton) {
+              installButton.style.display = 'block';
+              installButton.addEventListener('click', (e) => {
+                deferredPrompt.prompt();
+                deferredPrompt.userChoice.then((choiceResult) => {
+                  if (choiceResult.outcome === 'accepted') {
+                    console.log('User accepted the install prompt');
+                  } else {
+                    console.log('User dismissed the install prompt');
+                  }
+                  deferredPrompt = null;
+                });
+              });
+            }
+          });
+        });
+    </script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            function initializeModule(moduleId, progressBarId, progressTextId, storageKey) {
+                const moduleSection = document.getElementById(moduleId);
+                const moduleLinks = moduleSection.querySelectorAll("a");
+                const progressBar = document.getElementById(progressBarId);
+                const progressText = document.getElementById(progressTextId);
+
+                let clickedLinks = new Set(JSON.parse(localStorage.getItem(storageKey) || '[]'));
+
+                moduleLinks.forEach(link => {
+                    link.addEventListener("click", function(event) {
+                        event.preventDefault();  
+                        clickedLinks.add(link.href);
+                        localStorage.setItem(storageKey, JSON.stringify(Array.from(clickedLinks)));
+                        updateProgress();
+                        window.location.href = link.href;  
+                    });
+                });
+
+                function updateProgress() {
+                    const totalLinks = moduleLinks.length;
+                    const clickedLinksCount = clickedLinks.size;
+                    const completionRate = (totalLinks > 0) ? (clickedLinksCount / totalLinks) * 100 : 0;
+
+                    progressBar.style.width = `${completionRate}%`;
+                    progressText.textContent = `${completionRate.toFixed(0)}% concluído`;
+                }
+
+                updateProgress();
+            }
+
+            initializeModule('module1', 'progress-bar1', 'progress-text1', 'clickedLinks-module1');
+        });
+    </script>
+</body>
+</html>
