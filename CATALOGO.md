@@ -1,6 +1,6 @@
 # Learning Projects — Catálogo de Estudos
 
-Repositório privado que preserva exercícios, cursos, quizzes e projetos experimentais. Os itens desta coleção são organizados como material de aprendizado e não devem ser confundidos com aplicações de produção.
+Repositório público que preserva exercícios, cursos, quizzes e projetos experimentais. Os itens desta coleção são organizados como material de aprendizado e não devem ser confundidos com aplicações de produção.
 
 ## Projetos
 
