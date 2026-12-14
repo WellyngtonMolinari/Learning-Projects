@@ -12,7 +12,8 @@
     "Biblical-Quizz-Game",
     "InglesAgora",
     "TemplateCurso",
-    "Brasil"
+    "Brasil",
+    "django"
   ],
   "source_repositories_not_found_or_unavailable": [],
   "history": "git subtree import without --squash"
