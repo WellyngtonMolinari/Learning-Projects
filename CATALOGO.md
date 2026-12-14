@@ -17,6 +17,7 @@ Repositório privado que preserva exercícios, cursos, quizzes e projetos experi
 | **QuizBiblico** | Quiz de perguntas bíblicas. | Projeto de estudo |
 | **TemplateCurso** | Template para conteúdo de curso. | Template / estudo |
 | **TopicosInformatica** | Conteúdo e exercícios de informática. | Material de estudo |
+| **django** | Projeto introdutório Django 4.2, configuração e rotas HTTP simples. | Estudo / exercício |
 
 ## Como utilizar este repositório
 
