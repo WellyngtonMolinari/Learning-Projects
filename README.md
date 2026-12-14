@@ -2,7 +2,7 @@
 
 Cursos, exercícios, quizzes e projetos desenvolvidos durante estudos e experimentações.
 
-Este repositório reúne **11 projetos**, preservados em pastas individuais dentro de `projects/`.
+Este repositório reúne **12 projetos**, preservados em pastas individuais dentro de `projects/`.
 
 ## Projetos
 
@@ -17,6 +17,7 @@ Este repositório reúne **11 projetos**, preservados em pastas individuais dent
 - [InglesAgora](./projects/InglesAgora/)
 - [TemplateCurso](./projects/TemplateCurso/)
 - [Brasil](./projects/Brasil/)
+- [django](./projects/django/)
 
 ## Organização
 
