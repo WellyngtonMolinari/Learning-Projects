@@ -1,6 +1,6 @@
 {
   "destination": "WellyngtonMolinari/Learning-Projects",
-  "visibility": "private",
+  "visibility": "public",
   "source_repositories": [
     "CursoDeGithub",
     "CursoIngles",
@@ -13,7 +13,8 @@
     "InglesAgora",
     "TemplateCurso",
     "Brasil",
-    "django"
+    "django",
+    "Uri-Online-Judge"
   ],
   "source_repositories_not_found_or_unavailable": [],
   "history": "git subtree import without --squash"
