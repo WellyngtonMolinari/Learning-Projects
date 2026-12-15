@@ -18,6 +18,7 @@ Repositório público que preserva exercícios, cursos, quizzes e projetos exper
 | **TemplateCurso** | Template para conteúdo de curso. | Template / estudo |
 | **TopicosInformatica** | Conteúdo e exercícios de informática. | Material de estudo |
 | **django** | Projeto introdutório Django 4.2, configuração e rotas HTTP simples. | Estudo / exercício |
+| **Uri-Online-Judge** | Cinco soluções introdutórias em C para exercícios URI/Beecrowd da categoria Beginner. | Estudo / exercícios |
 
 ## Como utilizar este repositório
 
