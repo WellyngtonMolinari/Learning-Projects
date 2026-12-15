@@ -2,7 +2,7 @@
 
 Cursos, exercícios, quizzes e projetos desenvolvidos durante estudos e experimentações.
 
-Este repositório reúne **12 projetos**, preservados em pastas individuais dentro de `projects/`.
+Este repositório reúne **13 projetos**, preservados em pastas individuais dentro de `projects/`.
 
 ## Projetos
 
@@ -18,6 +18,7 @@ Este repositório reúne **12 projetos**, preservados em pastas individuais dent
 - [TemplateCurso](./projects/TemplateCurso/)
 - [Brasil](./projects/Brasil/)
 - [django](./projects/django/)
+- [Uri-Online-Judge](./projects/Uri-Online-Judge/)
 
 ## Organização
 
